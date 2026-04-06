@@ -1,0 +1,95 @@
+body {
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto Condensed', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url("../assets/img/systeme.jpg");
+    background-size: cover;
+    background-position: center;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+.app {
+    background-color: rgba(240,237,229,0.7);
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: auto;
+    max-width: 1400px;
+    height: auto;
+    margin: 0;
+}
+
+.canvas-datas{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+}
+
+.canvas{
+    border-radius: 10px;
+    
+}
+
+.info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    color: white;
+    background: #555;
+    border-radius: 10px;
+    
+}
+
+.info .details{
+    width: 90%;
+    max-width: 350px;
+    margin: 10px auto;
+}
+
+.info .details h2,.info .details div, .info .details p{
+    text-align: center;
+    margin: 2em 0;
+}
+.info .details strong{
+    color: #FF3333;
+}
+
+.info .details div img {
+    height: 150px;
+    display: block;
+    margin: 0 auto
+}
+
+button{
+    padding: 7px;
+    background: #555;
+    color: white;
+    border-radius: 7px;
+    width: 5em;
+    margin: 5px;
+    
+}
+
+.active{
+    background-color: #FF0000;
+}
